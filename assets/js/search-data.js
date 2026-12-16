@@ -60,7 +60,12 @@ ninja.data = [{
             },},{id: "news-moving-from-dhsc-to-the-department-for-transport",
           title: 'Moving from DHSC to the Department for Transport',
           description: "",
-          section: "News",},{id: "projects-air-quality-dashboard-and-r-package",
+          section: "News",},{id: "news-second-place-in-the-rss-2026-poster-competition",
+          title: 'Second Place in the RSS 2026 Poster Competition',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/rss-2026-poster-competition/";
+            },},{id: "projects-air-quality-dashboard-and-r-package",
           title: 'Air Quality Dashboard and R Package',
           description: "Reproducible tools and interactive dashboards for analysing and communicating air quality and emissions data.",
           section: "Projects",handler: () => {
@@ -85,6 +90,11 @@ ninja.data = [{
           description: "Spatial analysis of soil properties and measurement uncertainty for applications in flood modelling.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/soil-uncertainty-research/";
+            },},{id: "projects-statistical-emulation-and-decision-making-in-transport",
+          title: 'Statistical Emulation and Decision-Making in Transport',
+          description: "Exploring statistical emulation to enable more efficient uncertainty analysis of complex transport models and support investment decisions.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/transport-emulation/";
             },},{id: "projects-victoria-line-dashboard",
           title: 'Victoria Line Dashboard',
           description: "A personal data visualisation project tracking and exploring journeys on the Victoria line.",
