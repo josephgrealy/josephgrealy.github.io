@@ -27,10 +27,12 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a statistician currently working in the Civil Service. Right now, I am in the New Hospital Programme team in the Department of Health and Social Care, and previously I was in the air quality team at the Department for Environment, Food and Rural Affairs. In October 2026, I am due to move to a central uncertainty team in the Department of Transport. Uncertainty has followed me throughout my career - not literally, thankfully. I have had the opportunity to see and influence how uncertainty is quantified, communicated and used to inform real-world decisions. I am particularly interested in Bayesian methods, Gaussian Process emulation, Monte Carlo approaches, and communicating statistics clearly.
+I am a statistician currently working as an Uncertainty Analyst in the Transport Appraisal and Strategic Modelling team at the Department for Transport. My work focuses on how uncertainty is quantified and communicated in transport modelling, economic appraisal and major investment decisions. Previously, I worked in the New Hospital Programme at the Department of Health and Social Care and in the air quality team at the Department for Environment, Food and Rural Affairs.
+
+Uncertainty has followed me throughout my career - not literally, thankfully. I have had the opportunity to see and influence how uncertainty is quantified, communicated and used to inform real-world decisions. I am particularly interested in Bayesian methods, Gaussian Process emulation, Monte Carlo approaches, and communicating statistics clearly.
 
 I completed my Integrated Master's in Mathematics and Statistics at Durham University. For my dissertation, I developed a Gaussian Process emulator to analyse uncertainty in hydrological models across UK catchments. I also gained experience through a UKRI research placement on soil uncertainty and an OECD internship on disaster cost estimation in Southeast Asia.
 
 Away from work, I enjoy tinkering - as well as this website, I've built a couple of RShiny dashboards and am working on an iOS app (check out my projects page!).
 
-I am interested in pursuing a PhD in the future, with a focus on developing methods for modelling and communicating uncertainty in complex systems, including AI and machine learning applications, particularly where there are implications for health, environment, or policy.
+I am interested in pursuing a PhD at the intersection of AI, uncertainty quantification and decision-making under uncertainty. I am particularly interested in developing statistical and machine learning methods that help us better understand complex systems and inform public policy, with applications across climate, the environment, health and transport.

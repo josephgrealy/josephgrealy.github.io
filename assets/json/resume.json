@@ -5,7 +5,7 @@
     "image": "",
     "email": "",
     "url": "",
-    "summary": "Public-sector analyst specialising in analytical leadership, reproducible data tools, uncertainty analysis and clear evidence for policy decisions.",
+    "summary": "Statistician specialising in uncertainty quantification, statistical modelling and decision-making under uncertainty. Experienced in applying statistical and computational methods to complex challenges across environmental modelling, healthcare, transport and public policy.",
     "location": {
       "city": "London",
       "countryCode": "UK"
@@ -25,12 +25,26 @@
   },
   "work": [
     {
+      "name": "Department for Transport",
+      "position": "Uncertainty Analyst – Transport Appraisal and Strategic Modelling",
+      "startDate": "2026-10",
+      "endDate": "",
+      "summary": "Developing approaches to uncertainty quantification, scenario analysis and evidence-informed decision-making across transport modelling and appraisal.",
+      "highlights": [
+        "Exploring statistical emulation approaches to enable efficient uncertainty analysis of computationally intensive transport models.",
+        "Leading development of uncertainty and scenario analysis guidance within Transport Analysis Guidance (TAG).",
+        "Leading cross-cutting analytical projects, including climate scenarios and systems mapping of transport models and their interactions.",
+        "Providing analytical assurance of transport business cases, challenging model assumptions, analytical methods and the treatment of uncertainty.",
+        "Working with modellers, economists and policymakers to improve how analytical evidence informs major investment decisions."
+      ]
+    },
+    {
       "name": "Department of Health and Social Care",
       "position": "Fast Streamer, New Hospital Programme",
       "url": "",
       "startDate": "2025-10-01",
-      "endDate": "",
-      "summary": "Leading analytical work to support prioritisation, assurance and decision-making across the New Hospital Programme.",
+      "endDate": "2026-09",
+      "summary": "Led analytical work to support prioritisation, assurance and decision-making across the New Hospital Programme.",
       "highlights": [
         "Led development of a programme-wide prioritisation tool using automated pipelines and R Shiny to support sequencing and funding decisions.",
         "Chaired regular sessions with Deputy Directors to test assumptions, trade-offs and limitations, ensuring outputs were decision-ready.",
@@ -92,6 +106,18 @@
   ],
   "projects": [
     {
+      "name": "Statistical Emulation and Decision-Making in Transport",
+      "summary": "Exploring statistical emulation and probabilistic machine learning approaches to improve uncertainty analysis of complex transport models.",
+      "highlights": [
+        "Investigating computationally efficient approaches to sensitivity analysis, uncertainty propagation and scenario analysis.",
+        "Exploring how advanced statistical methods can support policy and investment decisions.",
+        "Connecting methodological research with uncertainty guidance and analytical practice."
+      ],
+      "startDate": "2026-10",
+      "endDate": "",
+      "url": "/projects/transport-emulation/"
+    },
+    {
       "name": "NHS Estates Prioritisation Tool",
       "summary": "A programme-wide analytical tool supporting sequencing and funding decisions for NHS estate investment.",
       "highlights": [
@@ -100,19 +126,19 @@
         "Designed for senior decision-makers, policy users and analytical assurance."
       ],
       "startDate": "2025-10-01",
-      "endDate": "",
-      "url": ""
+      "endDate": "2026-09",
+      "url": "/projects/nhs-estates-prioritisation/"
     },
     {
-      "name": "Air Quality Dashboard",
-      "summary": "Personal dashboard project exploring air quality data, trends and uncertainty communication.",
+      "name": "Master’s Dissertation – Gaussian Process Emulation for the GR4J Rainfall–Runoff Model",
+      "summary": "Developed a Gaussian Process emulator to analyse uncertainty in hydrological models across UK catchments.",
       "highlights": [
-        "Planned as a public-facing portfolio project.",
-        "Focused on accessible visualisation, reproducible analysis and clear communication of uncertainty."
+        "Fitted and validated Gaussian Process models against GR4J rainfall–runoff simulations.",
+        "Explored model behaviour without repeatedly running the full hydrological model."
       ],
       "startDate": "",
       "endDate": "",
-      "url": ""
+      "url": "/projects/gr4j-gaussian-process-emulation/"
     },
     {
       "name": "Soil Spatial Scale and Uncertainty",
@@ -124,19 +150,18 @@
       ],
       "startDate": "2024-07-01",
       "endDate": "2024-09-01",
-      "url": ""
+      "url": "/projects/soil-uncertainty-research/"
     },
     {
-      "name": "Gaussian Process Emulation for Flood Models",
-      "summary": "Master’s dissertation project applying Gaussian Process emulation to flood modelling.",
+      "name": "Air Quality Dashboard and R Package",
+      "summary": "Developed reproducible tools and interactive dashboards for air quality and emissions analysis at Defra.",
       "highlights": [
-        "Explored efficient approximation of computationally intensive flood models.",
-        "Applied statistical modelling and uncertainty analysis.",
-        "Focused on environmental modelling and decision-relevant uncertainty."
+        "Automated data processing in R and used Git/GitHub for version control.",
+        "Built R Shiny dashboards to help policy colleagues explore trends, scenarios and uncertainty."
       ],
       "startDate": "",
       "endDate": "",
-      "url": ""
+      "url": "/projects/air-quality-dashboard/"
     },
     {
       "name": "Tube App",
@@ -144,55 +169,53 @@
       "highlights": ["Applied data handling and interface design to a practical transport use case.", "Developed as a personal technical project."],
       "startDate": "",
       "endDate": "",
-      "url": ""
+      "url": "/projects/tube-dashboard/"
     }
   ],
   "skills": [
     {
-      "name": "Analytical Leadership",
-      "level": "",
-      "keywords": ["Analytical strategy", "Project leadership", "Decision support", "Quality assurance", "Senior briefing", "Stakeholder engagement"]
-    },
-    {
-      "name": "Data Science and Statistics",
-      "level": "",
+      "name": "Statistics and Machine Learning",
       "keywords": [
-        "Uncertainty analysis",
-        "Monte Carlo simulation",
+        "Uncertainty quantification",
         "Gaussian Process emulation",
-        "Regression",
-        "Spatial analysis",
-        "Multi-criteria decision analysis"
+        "Bayesian methods",
+        "Monte Carlo simulation",
+        "sensitivity analysis",
+        "regression",
+        "spatial statistics",
+        "time-series analysis"
       ]
     },
     {
-      "name": "Technical Tools",
-      "level": "",
-      "keywords": ["R", "Python", "SQL", "R Shiny", "Power BI", "Databricks", "Git/GitHub", "Quarto"]
+      "name": "Computational Tools",
+      "keywords": ["R", "Python", "SQL", "R Shiny", "Git/GitHub", "Quarto", "Databricks", "Power BI", "reproducible analytical pipelines"]
     },
     {
-      "name": "Policy and Analytical Domains",
-      "level": "",
+      "name": "Decision Science and Policy",
       "keywords": [
-        "Health and NHS capital",
-        "Climate and environment",
-        "Flood modelling",
-        "Air quality",
-        "Official statistics",
-        "Evidence for policy"
+        "Multi-criteria decision analysis",
+        "scenario analysis",
+        "expert elicitation",
+        "economic appraisal",
+        "analytical assurance",
+        "uncertainty communication"
       ]
+    },
+    {
+      "name": "Analytical Leadership",
+      "keywords": ["Research and project design", "project leadership", "stakeholder engagement", "quality assurance", "mentoring", "senior briefing"]
     }
   ],
   "education": [
     {
-      "institution": "",
+      "institution": "Durham University",
       "location": "",
       "url": "",
       "area": "Mathematics and Statistics",
       "studyType": "Integrated Master’s",
       "startDate": "",
       "endDate": "",
-      "score": "First Class",
+      "score": "First-Class Honours",
       "courses": [
         "Statistical modelling",
         "Operational research",
@@ -227,21 +250,27 @@
       "icon": ""
     }
   ],
+  "awards": [
+    {
+      "title": "Second Place – Poster Competition",
+      "awarder": "Royal Statistical Society International Conference",
+      "date": "2026",
+      "url": "/news/rss-2026-poster-competition/",
+      "summary": "Awarded second place for a poster presenting a multi-criteria decision analysis approach to prioritising NHS estates investment."
+    }
+  ],
   "interests": [
     {
-      "name": "Environment and climate",
-      "icon": "",
-      "keywords": ["Air quality", "Flood modelling", "Greenhouse gas emissions", "Environmental policy"]
+      "name": "Uncertainty quantification and AI",
+      "keywords": ["Gaussian Processes", "statistical emulation", "Bayesian methods", "probabilistic machine learning", "uncertainty propagation"]
     },
     {
-      "name": "Health and public services",
-      "icon": "",
-      "keywords": ["NHS infrastructure", "Left-shift and neighbourhood health", "Health policy", "Service delivery"]
+      "name": "Decision-making under uncertainty",
+      "keywords": ["Decision science", "sensitivity analysis", "scenario analysis", "decision-support tools", "evidence-informed public policy"]
     },
     {
-      "name": "Evidence-informed decision-making",
-      "icon": "",
-      "keywords": ["Uncertainty", "Official statistics", "Policy analysis", "Analytical communication"]
+      "name": "Applied statistical modelling",
+      "keywords": ["Climate and environmental modelling", "hydrology", "air quality", "healthcare", "transport systems and infrastructure"]
     }
   ]
 }
